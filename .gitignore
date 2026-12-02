@@ -1,0 +1,11 @@
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+out/
+*.mp4
+*.mov
+public/audio/*.wav
+public/audio/*.mp3
+.DS_Store
+Thumbs.db

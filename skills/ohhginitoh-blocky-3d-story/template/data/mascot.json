@@ -1,0 +1,35 @@
+{
+  "mascot": {
+    "skin": "#f0c8a8",
+    "hair": { "style": "animeSpiky", "color": "#1c1e24", "highlight": "#343946" },
+    "accessories": ["collar", "headphones"],
+    "accessoryAccent": "#38d9ff",
+    "outfit": {
+      "torso": { "kind": "streetJacket", "color": "#14171e", "inner": "#252a36", "accent": "#38d9ff" },
+      "sleeves": { "color": "#14171e", "length": 1, "cuff": "#242b38" },
+      "legs": { "color": "#1d222c", "length": 1, "shoes": "#0f1117" }
+    }
+  },
+  "mascotHoodie": {
+    "skin": "#f0c8a8",
+    "hair": { "style": "animeSpiky", "color": "#1c1e24", "highlight": "#343946" },
+    "accessories": ["collar", "headphones"],
+    "accessoryAccent": "#38d9ff",
+    "outfit": {
+      "torso": { "kind": "plain", "color": "#16181f" },
+      "sleeves": { "color": "#16181f", "length": 1, "cuff": "#232732" },
+      "legs": { "color": "#1b1e26", "length": 1, "shoes": "#0f1117" }
+    }
+  },
+  "mascotRed": {
+    "skin": "#f0c8a8",
+    "hair": { "style": "animeSpiky", "color": "#1c1e24", "highlight": "#343946" },
+    "accessories": ["collar", "headphones"],
+    "accessoryAccent": "#ff3b5c",
+    "outfit": {
+      "torso": { "kind": "streetJacket", "color": "#14171e", "inner": "#232630", "accent": "#ff3b5c" },
+      "sleeves": { "color": "#14171e", "length": 1, "cuff": "#282c38" },
+      "legs": { "color": "#1c202a", "length": 1, "shoes": "#0f1117" }
+    }
+  }
+}

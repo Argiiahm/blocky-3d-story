@@ -1,0 +1,11 @@
+{
+  "name": "ohhginitoh-blocky-3d-story",
+  "displayName": "ohhginitoh Blocky 3D Story Video (v2)",
+  "version": "2.0.0",
+  "description": "Full production pipeline for narrated, captioned 3D blocky-avatar story shorts rendered 100% in code (Three.js + Remotion) in the ohhginitoh v2 (@Sikuning_Roblox-grade) style with permanent mascot, 4-zone living 3D city, BokehPass DoF, 92 BPM music, and 120+ SFX.",
+  "suggestedPrompts": [
+    "Buatkan 10 ide judul video blocky 3D story baru untuk channel ohhginitoh",
+    "Buat video blocky 3D story baru pakai maskot ohhginitoh",
+    "Jalankan quality check pada video MP4 hasil renderku"
+  ]
+}

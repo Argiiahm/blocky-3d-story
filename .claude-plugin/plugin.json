@@ -1,0 +1,9 @@
+{
+  "name": "ohhginitoh-blocky-3d-story",
+  "displayName": "ohhginitoh Blocky 3D Story Video (v2)",
+  "version": "2.0.0",
+  "description": "Full production pipeline for narrated, captioned 3D blocky-avatar story shorts rendered 100% in code (Three.js + Remotion) in the ohhginitoh v2 style.",
+  "skills": [
+    "./skills/ohhginitoh-blocky-3d-story"
+  ]
+}
