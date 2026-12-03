@@ -110,7 +110,22 @@ const castPath = path.join(dir, "cast.json");
 const cast = fs.existsSync(castPath) ? JSON.parse(fs.readFileSync(castPath, "utf8")) : undefined;
 const file = shotsFile.parse({ fps: FPS, width: story.width ?? 720, height: story.height ?? 960, shots, cast });
 for (const s of file.shots) for (const a of s.actors) if (cast && !cast[a.character]) throw new Error(`shot ${s.id}: character "${a.character}" is not in cast.json (${Object.keys(cast).join(", ")})`);
-fs.writeFileSync(path.join(dir, "final.json"), JSON.stringify({ shots: file, captions, audio: story.audio }, null, 1));
+// Optional viral mid-climax CTA banner(s): "cta": { atWord | from, durationFrames?, title?, subtitle?, top?, sound? }
+const rawCtas = story.cta ? (Array.isArray(story.cta) ? story.cta : [story.cta]) : [];
+const cta = rawCtas.map((c: any) => {
+  const from = c.atWord !== undefined ? frameOf(c.atWord) : (c.from ?? 0);
+  if (c.sound !== false && fs.existsSync(path.join("sfx", "bell_pop.wav"))) {
+    sounds.push({ t: from / FPS, type: "bell_pop", gain: -2 });
+  }
+  return {
+    from,
+    ...(c.durationFrames ? { duration: c.durationFrames } : {}),
+    ...(c.title ? { title: c.title } : {}),
+    ...(c.subtitle ? { subtitle: c.subtitle } : {}),
+    ...(c.top !== undefined ? { top: c.top } : {}),
+  };
+});
+fs.writeFileSync(path.join(dir, "final.json"), JSON.stringify({ shots: file, captions, audio: story.audio, ...(cta.length ? { cta } : {}) }, null, 1));
 sounds.sort((a, b) => a.t - b.t);
 fs.writeFileSync(path.join(dir, "sounds.json"), JSON.stringify(sounds, null, 1));
 const lens = shots.map((s: any) => s.frames / FPS);

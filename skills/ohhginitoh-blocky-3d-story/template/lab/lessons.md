@@ -7,6 +7,13 @@ Remove a lesson that turned out to be wrong, and say so in the report.
 
 ## Open
 
+From "pasar-sawit-awan" (2026-12-03, final 63.3: measured 64.3, visual 61; sound 99, arc 79, pacing 74, colour 69, captions&faces 9/10):
+- **Give auto-split `_b` shots real motion (`push 0.16–0.20`) and true shot-size contrast (`make_story.py`):** Tiny `5–6%` push-ins on `_b` cuts dropped `camera` to `51` (`frame-to-frame 2.20 vs 9.62`) and caused medium-shot monotony; cut between medium (`dist 12`), tight face close-up (`dist 6.6–7.2`), and prop/overhead inserts.
+- **Rotate camera yaw across distinct set angles instead of reusing one frontal backdrop (`make_story.py`):** Overusing the front archway in `cloudMarket` reduced staging variety (`staging 5/10`); mix side-stall angles, reverse angles, high overhead geography shots, and low heroic/threat angles (`y = 2.6–3.2` looking up).
+- **Lower `hemi.intensity` (`0.75–0.90`) with stronger directional coloured `key` on night/coda looks (`make_story.py`):** High `hemi 1.54` kept characters evenly front-lit (`lighting 6/10`); stronger warm/red alarm spill at night and low-elevation golden sun (`from: [0.7, 0.28, 0.55]`) in the coda make characters sit inside the scene lighting.
+- **Avoid plain untextured box stand-ins for hero props and cloud slabs (`palmPlantation.ts` / `make_story.py`):** Primitive box props (`hover_bike`, `mini_house_3f`) and the flat underside slab lowered `world style` (`5/10`) and `detail` (`8.6% vs 13.6%`); use multi-part textured meshes + atmospheric depth haze (`fog.density 0.0026–0.0032`).
+- **Stage physical rescue/contact beats with true elevation/pose contrast (`make_story.py`):** Keep `110+` shots (`pacing` jumped `58 → 74`) and `ty 4.65–4.75` (`captions & faces 9/10`, `404/404` exact), but stage rescues with kneeling-on-edge reach + vertical height offset rather than standing side-by-side (`shot 100`).
+
 From "gravitasi-bohong" (2026-12-02, final 71.3: measured 67.2, visual 81 — new studio visual record!; sound 98, arc 77, camera 76, colour 72):
 - **Dim night skyscraper window density/emissive in `cleanTown.ts` (`lit` probability ~33%, `emissiveIntensity <= 0.20`):** Dense bright-white night windows behind floating citizens (`shots 41–67`) added visual clutter behind foreground silhouettes.
 - **Check headroom and caption-zone clearance on dynamic/kneeling close-ups (`make_story.py`):** Keep close-up `ty` in `4.5–4.7` (prevents head crops like shots 58/60 and prevents captions crossing the mouth/eyes on low/kneeling beats like shots 59 & 65).

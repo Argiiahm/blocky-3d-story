@@ -13,6 +13,7 @@ import { buildKitchen, KITCHEN_DEFAULTS, type KitchenParams } from "./kitchen";
 import { buildNightField, NIGHT_FIELD_DEFAULTS, type NightFieldParams } from "./nightField";
 import { buildForest, FOREST_DEFAULTS, type ForestParams } from "./forest";
 import { buildCleanTown, CLEAN_TOWN_DEFAULTS, type CleanTownParams } from "./cleanTown";
+import { buildPalmPlantation, PALM_PLANTATION_DEFAULTS, type PalmPlantationParams } from "./palmPlantation";
 
 /** a set may return effects it placed itself (e.g. flames on its fire bowls); the shot updates them every frame */
 export type SetBuilder = (scene: THREE.Scene, params: Record<string, unknown>, seed: number) => void | Vfx[];
@@ -54,6 +55,9 @@ sets.add("volcano", (scene, p, seed) => {
 });
 sets.add("cleanTown", (scene, p) => {
   buildCleanTown(scene, { ...CLEAN_TOWN_DEFAULTS, ...(p as Partial<CleanTownParams>) });
+});
+sets.add("palmPlantation", (scene, p) => {
+  buildPalmPlantation(scene, { ...PALM_PLANTATION_DEFAULTS, ...(p as Partial<PalmPlantationParams>) });
 });
 sets.add("forest", (scene, p, seed) => {
   const q = p as Partial<ForestParams>;

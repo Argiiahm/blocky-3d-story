@@ -44,16 +44,27 @@ When initializing or auditing a studio, ensure every v2 visual & pipeline upgrad
    - Modular 3D accessories (`ACCESSORY_IDS`): `"collar"`, `"headphones"` (neck), `"headphonesOn"` (on-head), `"chain"`, `"wristCounter"`, `"scarf"`, `"glasses"`, `"goggles"`.
    - Floating colorful overhead badges/numbers (`characterDef.overhead`): `512×512` gradient `THREE.Sprite` at `(0, 2.25, 0)` (hidden in `FaceSheet`).
 
-4. **Clean Living 3D City Worlds, Depth-of-Field Blur & Alive Poses (`cleanTown.ts`, `post/pipeline.ts`, `anim/clips.ts`)**
+4. **Clean Living 3D City & Plantation Worlds, Depth-of-Field Blur & Alive Poses (`cleanTown.ts`, `palmPlantation.ts`, `post/pipeline.ts`, `anim/clips.ts`)**
    - `cleanTown` (`setParams: { zone: "park" | "street" | "plaza" | "school", bench?, clockHour?, clockMinute?, night? }`): 4 full-3D living Roblox city districts with recessed glass storefronts, slanted striped awnings, illuminated 3D shop signs (`KEDAI KOPI`, `MART 24`, `TOKO BUKU`, `BAKERY`, `ARCADE`, `SMA KOTA`), protruding balconies, rooftop HVACs, 2-lane asphalt roads + zebra crosswalks, parked blocky cars, glowing streetlamps, brick tree planters, and a multi-height glowing downtown skyline at night.
+   - `palmPlantation` (`setParams: { zone: "valley" | "backyard" | "cloudMarket" | "underCloud", night?, gateAlert?, tiltDeg?, brokenFrond? }`): 4 full-3D Indonesian oil palm & sky-market districts (red-dirt palm rows + `POS TIMBANG` + harvest truck + colossal sky palm, village backyard + skinny palm, wooden-boardwalk floating cloud market with festival pennants & `MAX BEBAN 100 TON` / `OVERLOAD!` gate, and underside rafters overlooking the valley).
    - Optional Depth-of-Field (`post.dof?: { focus, aperture, maxblur }`) via Three.js `BokehPass` for crisp foreground avatars and softly blurred architectural backgrounds.
    - Alive clips: `coolIdle`, `sit`, `kneel`, `handsOnHips`, `floatRise`, `floatHover`, `floatHigh`, `floatDown`, `jumpReach`, `pullRope`, plus standard walk/run/gesture clips.
 
-5. **Sleek Subtitles & Permanent Watermark (`src/remotion/Captions.tsx`, `src/remotion/Final.tsx`)**
+5. **Sleek Subtitles, Viral CTA Banner & Permanent Watermark (`src/remotion/Captions.tsx`, `src/remotion/Final.tsx`, `scripts/build-video.ts`)**
    - **Captions (`Captions.tsx`):** One word at a time, `Poppins-Bold`, white `#FCFCFC` fill, black stroke & drop shadow:
      ```ts
      export const CAPTION_TUNE = { xHeight: 24, baseline: 705, outline: 3, shadow: 2 };
      ```
+   - **Permanent Viral Mid-Climax CTA Banner (`Final.tsx` + `story.json` `cta`):** EVERY video MUST include an animated upper-center CTA banner (`CtaBanner`, top `92 * k` — clear of the watermark, character faces, bottom captions, and YouTube Shorts right-side UI) triggered at the peak crisis / first-try `"Gagal."` suspense beat right before the hero's comeback (for ~3.1 s / `95` frames, auto-cued with `bell_pop` SFX):
+     ```json
+     "cta": {
+       "atWord": 318,
+       "durationFrames": 95,
+       "title": "LIKE DAN SUBSCRIBE",
+       "subtitle": "Untuk Bantu Dia!"
+     }
+     ```
+     Customize `subtitle` to fit each story's stakes (e.g. `"Untuk Bantu Dia!"`, `"Biar Dia Berhasil!"`, `"Buat Selamatkan Kota!"`).
    - **Watermark (`Final.tsx`):** Permanent top-right `"ohhginitoh"` (`watermark = "ohhginitoh"`, `top: 24 * k, right: 26 * k`, `fontSize: 22 * k`, semi-transparent white with soft dark stroke/shadow).
 
 6. **Engine & Tooling Reliability**

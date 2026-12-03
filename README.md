@@ -18,7 +18,7 @@ Designed so **any AI coding agent** (Antigravity, Claude Code, Codex, Cursor, Wi
   - `street`: 2-lane asphalt commercial avenue (`MART 24`, `TOKO BUKU`, `ARCADE`, `CAFE`, `BAKERY`), zebra crosswalk, sidewalks, streetlamps, and cars.
   - `plaza`: grand downtown city square encircled by illuminated glass skyscrapers (`night: true` lights up windows, shop signs, lamps, and headlights).
   - `school`: `SMA KOTA` campus courtyard.
-- **Cinematography & Branding:** `RoundedBoxGeometry` R6 bevels, `BokehPass` Depth-of-Field blur, alive clips (`sit`, `coolIdle`, `kneel`, `handsOnHips`, `floatRise`, `floatHover`, `floatHigh`, `floatDown`, `jumpReach`, `pullRope`), compact one-word `Poppins-Bold` captions (`xHeight: 24`), permanent top-right `"ohhginitoh"` watermark.
+- **Cinematography, CTA & Branding:** `RoundedBoxGeometry` R6 bevels, `BokehPass` Depth-of-Field blur, alive clips (`sit`, `coolIdle`, `kneel`, `handsOnHips`, `floatRise`, `floatHover`, `floatHigh`, `floatDown`, `jumpReach`, `pullRope`), compact one-word `Poppins-Bold` captions (`xHeight: 24`), **animated mid-climax viral CTA banner** (`"LIKE DAN SUBSCRIBE / Untuk Bantu Dia!"` with thumbs-up & bell bounce + `bell_pop` SFX), permanent top-right `"ohhginitoh"` watermark, plus our 4-zone **`palmPlantation`** 3D set (`valley`, `backyard`, `cloudMarket`, `underCloud`).
 - **Audio & Resumable Pipeline:** Whisper word alignment, 92 BPM act-synced cinematic underscore (`make_music.py`), 120+ layered SFX pack (`template/sfx/`), resumable 250-frame chunked MP4 rendering (`render_chunks.ps1`), timing verification (`verify_final.py`), and self-improving QA loop (`qa_score.py` + `lab/lessons.md`).
 
 ---
